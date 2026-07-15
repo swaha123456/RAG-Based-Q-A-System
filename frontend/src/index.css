@@ -1,0 +1,56 @@
+:root {
+  --bg: #fff;
+  --card-bg: #ffffff;
+  --text: #2b2118;
+  --text-muted: #8a8078;
+  --border: #ddd3c7;
+  --code-bg: #f4efe6;
+  --accent: #e8602c;
+  --accent-hover: #d6511f;
+  --chip-bg: #ece8fb;
+  --chip-text: #6b4fe0;
+  --user-bubble: #2b2118;
+  --user-bubble-text: #fff;
+
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 16px/145% var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--sans);
+  color: var(--text);
+}
+
+p {
+  margin: 0;
+}
+
+code {
+  font-family: var(--mono);
+  border-radius: 4px;
+  font-size: 14px;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
